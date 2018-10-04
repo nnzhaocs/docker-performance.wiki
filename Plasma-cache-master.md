@@ -1,4 +1,4 @@
-#Plasma distributed in-memory cache
+# Plasma distributed in-memory cache
 
 Plasma cache is used for caching hot layers to improve registry performance. 
 
